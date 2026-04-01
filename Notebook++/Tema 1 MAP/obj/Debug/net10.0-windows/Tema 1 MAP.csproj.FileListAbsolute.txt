@@ -1,0 +1,23 @@
+C:\Users\claud\source\repos\Tema 1 MAP\Tema 1 MAP\bin\Debug\net10.0-windows\Tema 1 MAP.exe
+C:\Users\claud\source\repos\Tema 1 MAP\Tema 1 MAP\bin\Debug\net10.0-windows\Tema 1 MAP.deps.json
+C:\Users\claud\source\repos\Tema 1 MAP\Tema 1 MAP\bin\Debug\net10.0-windows\Tema 1 MAP.runtimeconfig.json
+C:\Users\claud\source\repos\Tema 1 MAP\Tema 1 MAP\bin\Debug\net10.0-windows\Tema 1 MAP.dll
+C:\Users\claud\source\repos\Tema 1 MAP\Tema 1 MAP\bin\Debug\net10.0-windows\Tema 1 MAP.pdb
+C:\Users\claud\source\repos\Tema 1 MAP\Tema 1 MAP\obj\Debug\net10.0-windows\MainWindow.g.cs
+C:\Users\claud\source\repos\Tema 1 MAP\Tema 1 MAP\obj\Debug\net10.0-windows\App.g.cs
+C:\Users\claud\source\repos\Tema 1 MAP\Tema 1 MAP\obj\Debug\net10.0-windows\Tema 1 MAP_MarkupCompile.cache
+C:\Users\claud\source\repos\Tema 1 MAP\Tema 1 MAP\obj\Debug\net10.0-windows\MainWindow.baml
+C:\Users\claud\source\repos\Tema 1 MAP\Tema 1 MAP\obj\Debug\net10.0-windows\Tema 1 MAP.g.resources
+C:\Users\claud\source\repos\Tema 1 MAP\Tema 1 MAP\obj\Debug\net10.0-windows\Tema 1 MAP.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\claud\source\repos\Tema 1 MAP\Tema 1 MAP\obj\Debug\net10.0-windows\Tema 1 MAP.AssemblyInfoInputs.cache
+C:\Users\claud\source\repos\Tema 1 MAP\Tema 1 MAP\obj\Debug\net10.0-windows\Tema 1 MAP.AssemblyInfo.cs
+C:\Users\claud\source\repos\Tema 1 MAP\Tema 1 MAP\obj\Debug\net10.0-windows\Tema 1 MAP.csproj.CoreCompileInputs.cache
+C:\Users\claud\source\repos\Tema 1 MAP\Tema 1 MAP\obj\Debug\net10.0-windows\Tema 1 MAP.dll
+C:\Users\claud\source\repos\Tema 1 MAP\Tema 1 MAP\obj\Debug\net10.0-windows\refint\Tema 1 MAP.dll
+C:\Users\claud\source\repos\Tema 1 MAP\Tema 1 MAP\obj\Debug\net10.0-windows\Tema 1 MAP.pdb
+C:\Users\claud\source\repos\Tema 1 MAP\Tema 1 MAP\obj\Debug\net10.0-windows\Tema 1 MAP.genruntimeconfig.cache
+C:\Users\claud\source\repos\Tema 1 MAP\Tema 1 MAP\obj\Debug\net10.0-windows\ref\Tema 1 MAP.dll
+C:\Users\claud\source\repos\Tema 1 MAP\Tema 1 MAP\obj\Debug\net10.0-windows\Core\AboutWindow.baml
+C:\Users\claud\source\repos\Tema 1 MAP\Tema 1 MAP\obj\Debug\net10.0-windows\Core\AboutWindow.g.cs
+C:\Users\claud\source\repos\Tema 1 MAP\Tema 1 MAP\obj\Debug\net10.0-windows\Core\FindReplaceWindow.baml
+C:\Users\claud\source\repos\Tema 1 MAP\Tema 1 MAP\obj\Debug\net10.0-windows\Core\FindReplaceWindow.g.cs
